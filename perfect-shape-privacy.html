@@ -3,20 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — Draw the Shape! | Portucale Studio</title>
+  <title>Privacy Policy — Draw the Shape! (Pro &amp; Lite) | Portucale Studio</title>
   <style>
     :root { --bg:#f8fafc; --card:#ffffff; --text:#1e293b; --muted:#475569; --accent:#2563eb; --ok:#ecfdf5; --ok-b:#a7f3d0; --ok-t:#065f46; }
     * { box-sizing: border-box; }
     body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; padding:24px 16px; }
-    .wrap { max-width:760px; margin:0 auto; background:var(--card); border-radius:20px; padding:28px 30px; box-shadow:0 12px 32px rgba(15,23,42,.08); border:1px solid #e2e8f0; }
-    .top { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; border-bottom:2px solid #f1f5f9; padding-bottom:16px; margin-bottom:20px; }
-    h1 { margin:0; font-size:1.55rem; }
+    .wrap { max-width:780px; margin:0 auto; background:var(--card); border-radius:20px; padding:28px 30px; box-shadow:0 12px 32px rgba(15,23,42,.08); border:1px solid #e2e8f0; }
+    .top { display:flex; align-items:flex-start; justify-content:space-between; gap:14px; flex-wrap:wrap; border-bottom:2px solid #f1f5f9; padding-bottom:16px; margin-bottom:20px; }
+    h1 { margin:0; font-size:1.5rem; }
+    .studio { font-size:.92rem; color:#64748b; font-weight:600; margin-top:4px; }
     .badge { background:var(--ok); border:1px solid var(--ok-b); color:var(--ok-t); padding:12px 16px; border-radius:14px; font-weight:600; margin:16px 0; }
-    h2 { font-size:1.12rem; margin:22px 0 8px; color:#0f172a; }
+    h2 { font-size:1.1rem; margin:22px 0 8px; color:#0f172a; }
     p, li { color:var(--muted); }
-    .lang-bar { display:flex; gap:8px; }
-    .lang-btn { border:2px solid #cbd5e1; background:#fff; border-radius:999px; padding:6px 14px; font-weight:700; cursor:pointer; }
+    .lang-bar { display:flex; gap:6px; flex-wrap:wrap; }
+    .lang-btn { border:2px solid #cbd5e1; background:#fff; border-radius:999px; padding:5px 11px; font-weight:700; font-size:.82rem; cursor:pointer; color:#334155; }
     .lang-btn.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+    .lang-section { display:none; }
+    .lang-section.active { display:block; }
     footer { margin-top:28px; padding-top:14px; border-top:1px solid #e2e8f0; font-size:.86rem; color:#64748b; }
   </style>
 </head>
@@ -24,62 +27,147 @@
   <main class="wrap">
     <div class="top">
       <div>
-        <h1 id="pageTitle">Privacy Policy — Draw the Shape!</h1>
-        <div style="font-size:.9rem; color:#64748b; font-weight:600;">Portucale Studio · <code>com.portucale.perfectshape</code> &amp; <code>com.portucale.perfectshape.lite</code></div>
+        <h1 id="pageTitle">Privacy Policy — Draw the Shape! (Pro &amp; Lite)</h1>
+        <div class="studio">Portucale Studio</div>
       </div>
-      <div class="lang-bar">
-        <button class="lang-btn active" id="btnEn" type="button" onclick="setLang('en')">🇬🇧 English</button>
-        <button class="lang-btn" id="btnPt" type="button" onclick="setLang('pt')">🇵🇹 Português</button>
+      <div class="lang-bar" role="group" aria-label="Language">
+        <button class="lang-btn active" data-lang="en" type="button" onclick="setLang('en')">🇬🇧 EN</button>
+        <button class="lang-btn" data-lang="pt" type="button" onclick="setLang('pt')">🇵🇹 PT</button>
+        <button class="lang-btn" data-lang="es" type="button" onclick="setLang('es')">🇪🇸 ES</button>
+        <button class="lang-btn" data-lang="fr" type="button" onclick="setLang('fr')">🇫🇷 FR</button>
+        <button class="lang-btn" data-lang="de" type="button" onclick="setLang('de')">🇩🇪 DE</button>
+        <button class="lang-btn" data-lang="it" type="button" onclick="setLang('it')">🇮🇹 IT</button>
       </div>
     </div>
 
-    <div id="contentEn">
-      <div class="badge">🔒 100% Offline &amp; Family-Safe: Draw the Shape! contains no ads, no third-party trackers, no user accounts, and collects zero personal data.</div>
+    <section class="lang-section active" data-lang="en">
+      <div class="badge">🔒 100% Offline &amp; Family-Safe: Draw the Shape! (Pro &amp; Lite) contains no ads, no third-party trackers, no user accounts, and collects zero personal data.</div>
       <h2>1. Data Collection</h2>
       <p><strong>Portucale Studio</strong> does not collect, store on external servers, sell, or share any personal information (names, emails, location, device identifiers, or usage analytics) from adults or children.</p>
       <h2>2. Local Device Storage</h2>
-      <p>Game progress (stars, high scores, Album, Museum drawings, badges, Adventure levels, local player name/avatar, and preferences) is stored exclusively on your device using local storage. You can erase all local data at any time by clearing the app's storage in Android settings or uninstalling the app.</p>
+      <p>Game progress (stars, high scores, Album, Museum drawings, badges, Adventure levels, local player name/avatar, and preferences) is stored exclusively on your device. You can erase all local data at any time by clearing the app's storage in Android settings or uninstalling the app.</p>
       <h2>3. Optional Permissions &amp; Actions</h2>
       <ul>
-        <li><strong>Save / Share Polaroid Photos:</strong> only when you explicitly tap <em>Save Photo</em> or <em>Share</em> is a drawing saved locally to your device Gallery (<code>Pictures/PerfectShape</code>) or handed to Android's native share sheet.</li>
-        <li><strong>Vibration (<code>VIBRATE</code>):</strong> used solely for subtle haptic feedback during gameplay.</li>
+        <li><strong>Save / Share Polaroid Photos:</strong> only when you explicitly tap <em>Save Photo</em> or <em>Share</em> is a drawing saved locally to your device Gallery or handed to Android's native share sheet.</li>
+        <li><strong>Vibration:</strong> used solely for subtle haptic feedback during gameplay.</li>
         <li><strong>Export / Import Progress (JSON):</strong> lets you manually back up and transfer your local progress.</li>
       </ul>
       <h2>4. Children &amp; Families Policy</h2>
       <p>This app is designed for ages 5–14 and complies with the Google Play Families Policy: zero advertising, zero data collection, and a math Parental Gate before any external store link in the Lite edition.</p>
       <h2>5. Contact</h2>
       <p>For privacy or support inquiries, please use the developer support email listed on the Google Play Store page for <strong>Portucale Studio</strong>.</p>
-    </div>
+    </section>
 
-    <div id="contentPt" style="display:none;">
-      <div class="badge">🔒 100% Offline e Seguro para Famílias: Desenha a Figura! não tem anúncios, não usa rastreadores, não pede conta e recolhe zero dados pessoais.</div>
+    <section class="lang-section" data-lang="pt">
+      <div class="badge">🔒 100% Offline e Seguro para Famílias: Desenha a Figura! (Pro &amp; Lite) não tem anúncios, não usa rastreadores, não pede conta e recolhe zero dados pessoais.</div>
       <h2>1. Recolha de Dados</h2>
       <p>A <strong>Portucale Studio</strong> não recolhe, não armazena em servidores externos, não vende nem partilha quaisquer dados pessoais (nome real, email, localização, identificadores de dispositivo ou dados de utilização) de adultos ou crianças.</p>
       <h2>2. Armazenamento Local no Dispositivo</h2>
       <p>Todo o progresso do jogo (estrelas, recordes, Álbum, Museu, medalhas, níveis da Aventura, nome/avatar local e preferências) fica guardado exclusivamente no teu dispositivo. Podes apagar estes dados a qualquer momento limpando os dados da aplicação nas definições do Android ou desinstalando a app.</p>
       <h2>3. Permissões e Funcionalidades Opcionais</h2>
       <ul>
-        <li><strong>Guardar / Partilhar Fotos Polaroid:</strong> apenas quando tocas explicitamente em <em>Guardar Foto</em> ou <em>Partilhar</em> a imagem é guardada na Galeria (<code>Pictures/PerfectShape</code>) ou entregue à janela de partilha do Android.</li>
-        <li><strong>Vibração (<code>VIBRATE</code>):</strong> usada apenas para feedback háptico subtil durante o jogo.</li>
+        <li><strong>Guardar / Partilhar Fotos Polaroid:</strong> apenas quando tocas explicitamente em <em>Guardar Foto</em> ou <em>Partilhar</em> a imagem é guardada na Galeria ou entregue à janela de partilha do Android.</li>
+        <li><strong>Vibração:</strong> usada apenas para feedback háptico subtil durante o jogo.</li>
         <li><strong>Exportar / Importar Progresso (JSON):</strong> permite criar manualmente uma cópia de segurança local do progresso.</li>
       </ul>
       <h2>4. Crianças e Política de Famílias</h2>
       <p>Esta aplicação destina-se a crianças e famílias (5–14 anos) e cumpre a Política de Famílias da Google Play: sem anúncios, sem recolha de dados e com Parental Gate matemático antes de qualquer ligação externa na edição Lite.</p>
       <h2>5. Contacto</h2>
       <p>Para questões de privacidade ou suporte, utiliza o email de suporte indicado na ficha da <strong>Portucale Studio</strong> na Google Play Store.</p>
-    </div>
+    </section>
+
+    <section class="lang-section" data-lang="es">
+      <div class="badge">🔒 100% Sin Conexión y Seguro para Familias: ¡Dibuja la Figura! (Pro &amp; Lite) no tiene anuncios, ni rastreadores, ni cuentas, y no recopila datos personales.</div>
+      <h2>1. Recopilación de Datos</h2>
+      <p><strong>Portucale Studio</strong> no recopila, almacena en servidores externos, vende ni comparte ningún dato personal (nombres, correos, ubicación, identificadores de dispositivo o analíticas) de adultos ni de niños.</p>
+      <h2>2. Almacenamiento Local</h2>
+      <p>El progreso del juego (estrellas, récords, Álbum, Museo, medallas, niveles de Aventura, nombre/avatar local y preferencias) se guarda únicamente en tu dispositivo. Puedes borrarlo en cualquier momento desde los ajustes de Android o desinstalando la aplicación.</p>
+      <h2>3. Permisos y Funciones Opcionales</h2>
+      <ul>
+        <li><strong>Guardar / Compartir Fotos Polaroid:</strong> solo cuando pulsas explícitamente <em>Guardar Foto</em> o <em>Compartir</em> se guarda el dibujo en tu Galería o se envía al menú nativo de compartir de Android.</li>
+        <li><strong>Vibración:</strong> utilizada únicamente para respuesta táctil sutil durante el juego.</li>
+        <li><strong>Exportar / Importar Progreso (JSON):</strong> permite hacer copias de seguridad manuales de tu progreso local.</li>
+      </ul>
+      <h2>4. Política para Familias</h2>
+      <p>Diseñada para edades de 5 a 14 años y conforme a la Política de Familias de Google Play: sin anuncios, sin recopilación de datos y con control parental matemático antes de cualquier enlace externo en la edición Lite.</p>
+      <h2>5. Contacto</h2>
+      <p>Para consultas de privacidad o soporte, utiliza el correo de soporte indicado en la página de <strong>Portucale Studio</strong> en Google Play Store.</p>
+    </section>
+
+    <section class="lang-section" data-lang="fr">
+      <div class="badge">🔒 100% Hors Ligne et Adapté aux Familles : Dessine la Forme ! (Pro &amp; Lite) ne contient aucune publicité, aucun traceur, aucun compte et ne collecte aucune donnée personnelle.</div>
+      <h2>1. Collecte de Données</h2>
+      <p><strong>Portucale Studio</strong> ne collecte, ne stocke sur des serveurs externes, ne vend et ne partage aucune donnée personnelle (nom, e-mail, localisation, identifiant d'appareil ou statistiques) d'adultes ou d'enfants.</p>
+      <h2>2. Stockage Local sur l'Appareil</h2>
+      <p>Votre progression (étoiles, records, Album, Musée, médailles, niveaux Aventure, pseudo/avatar local et préférences) est enregistrée exclusivement sur votre appareil. Vous pouvez tout effacer à tout moment dans les paramètres Android ou en désinstallant l'application.</p>
+      <h2>3. Autorisations et Fonctions Optionnelles</h2>
+      <ul>
+        <li><strong>Enregistrer / Partager des Photos Polaroid :</strong> uniquement lorsque vous appuyez sur <em>Enregistrer</em> ou <em>Partager</em>, le dessin est enregistré dans votre Galerie ou transmis au menu de partage Android.</li>
+        <li><strong>Vibration :</strong> utilisée uniquement pour un léger retour haptique pendant le jeu.</li>
+        <li><strong>Exporter / Importer la Progression (JSON) :</strong> permet de sauvegarder manuellement votre progression locale.</li>
+      </ul>
+      <h2>4. Politique Famille</h2>
+      <p>Conçue pour les enfants de 5 à 14 ans et conforme au règlement Famille de Google Play : zéro publicité, zéro collecte de données et contrôle parental mathématique avant tout lien externe dans l'édition Lite.</p>
+      <h2>5. Contact</h2>
+      <p>Pour toute question relative à la confidentialité ou au support, utilisez l'adresse e-mail de support affichée sur la fiche Google Play de <strong>Portucale Studio</strong>.</p>
+    </section>
+
+    <section class="lang-section" data-lang="de">
+      <div class="badge">🔒 100% Offline &amp; Familienfreundlich: Zeichne die Form! (Pro &amp; Lite) enthält keine Werbung, keine Tracker, keine Benutzerkonten und erhebt keinerlei personenbezogene Daten.</div>
+      <h2>1. Datenerhebung</h2>
+      <p><strong>Portucale Studio</strong> erhebt, speichert auf externen Servern, verkauft oder teilt keinerlei personenbezogene Daten (Namen, E-Mails, Standort, Gerätekennungen oder Nutzungsanalysen) von Erwachsenen oder Kindern.</p>
+      <h2>2. Lokale Speicherung auf dem Gerät</h2>
+      <p>Spielfortschritte (Sterne, Bestleistungen, Album, Museum, Abzeichen, Abenteuer-Level, lokaler Spielername/Avatar und Einstellungen) werden ausschließlich lokal auf Ihrem Gerät gespeichert und können jederzeit über die Android-Einstellungen oder durch Deinstallation gelöscht werden.</p>
+      <h2>3. Optionale Berechtigungen &amp; Funktionen</h2>
+      <ul>
+        <li><strong>Polaroid-Fotos speichern / teilen:</strong> nur wenn Sie ausdrücklich auf <em>Foto speichern</em> oder <em>Teilen</em> tippen, wird eine Zeichnung in Ihrer Galerie gespeichert oder an das Android-Teilen-Menü übergeben.</li>
+        <li><strong>Vibration:</strong> ausschließlich für dezentes haptisches Feedback beim Spielen.</li>
+        <li><strong>Fortschritt exportieren / importieren (JSON):</strong> ermöglicht manuelle lokale Sicherungen Ihres Spielfortschritts.</li>
+      </ul>
+      <h2>4. Richtlinie für Familien</h2>
+      <p>Für Kinder von 5–14 Jahren entwickelt und konform mit der Google Play-Familienrichtlinie: keine Werbung, keine Datenerhebung und eine mathematische Kindersicherung vor externen Store-Links in der Lite-Version.</p>
+      <h2>5. Kontakt</h2>
+      <p>Bei Fragen zum Datenschutz oder Support nutzen Sie bitte die auf der Google Play-Seite von <strong>Portucale Studio</strong> angegebene Support-E-Mail-Adresse.</p>
+    </section>
+
+    <section class="lang-section" data-lang="it">
+      <div class="badge">🔒 100% Offline e Sicuro per le Famiglie: Disegna la Forma! (Pro &amp; Lite) non contiene pubblicità, nessun tracker, nessun account e non raccoglie dati personali.</div>
+      <h2>1. Raccolta dei Dati</h2>
+      <p><strong>Portucale Studio</strong> non raccoglie, non memorizza su server esterni, non vende né condivide alcun dato personale (nomi, email, posizione, identificativi del dispositivo o statistiche) di adulti o bambini.</p>
+      <h2>2. Archiviazione Locale sul Dispositivo</h2>
+      <p>I progressi di gioco (stelle, record, Album, Museo, medaglie, livelli Avventura, nome/avatar locale e preferenze) sono salvati esclusivamente sul tuo dispositivo. Puoi eliminarli in qualsiasi momento dalle impostazioni Android o disinstallando l'app.</p>
+      <h2>3. Permessi e Funzioni Opzionali</h2>
+      <ul>
+        <li><strong>Salva / Condividi Foto Polaroid:</strong> solo quando tocchi esplicitamente <em>Salva Foto</em> o <em>Condividi</em> il disegno viene salvato nella Galleria o passato al menu di condivisione Android.</li>
+        <li><strong>Vibrazione:</strong> usata esclusivamente per un leggero feedback tattile durante il gioco.</li>
+        <li><strong>Esporta / Importa Progressi (JSON):</strong> consente di creare manualmente un backup locale dei progressi.</li>
+      </ul>
+      <h2>4. Norme per le Famiglie</h2>
+      <p>Progettata per la fascia 5–14 anni e conforme alle Norme per le Famiglie di Google Play: nessuna pubblicità, nessuna raccolta dati e controllo parentale matematico prima di qualsiasi link esterno nell'edizione Lite.</p>
+      <h2>5. Contatti</h2>
+      <p>Per domande su privacy o supporto, utilizza l'email di supporto indicata sulla pagina Google Play di <strong>Portucale Studio</strong>.</p>
+    </section>
 
     <footer>© 2026 Portucale Studio · Last updated: December 2026</footer>
   </main>
   <script>
+    const TITLES = {
+      en: 'Privacy Policy — Draw the Shape! (Pro & Lite)',
+      pt: 'Política de Privacidade — Desenha a Figura! (Pro & Lite)',
+      es: 'Política de Privacidad — ¡Dibuja la Figura! (Pro & Lite)',
+      fr: 'Politique de Confidentialité — Dessine la Forme ! (Pro & Lite)',
+      de: 'Datenschutzerklärung — Zeichne die Form! (Pro & Lite)',
+      it: 'Informativa sulla Privacy — Disegna la Forma! (Pro & Lite)'
+    };
     function setLang(l) {
-      document.getElementById('contentEn').style.display = l === 'en' ? 'block' : 'none';
-      document.getElementById('contentPt').style.display = l === 'pt' ? 'block' : 'none';
-      document.getElementById('btnEn').classList.toggle('active', l === 'en');
-      document.getElementById('btnPt').classList.toggle('active', l === 'pt');
-      document.getElementById('pageTitle').textContent = l === 'pt' ? 'Política de Privacidade — Desenha a Figura!' : 'Privacy Policy — Draw the Shape!';
+      if (!TITLES[l]) l = 'en';
+      document.documentElement.lang = l;
+      document.getElementById('pageTitle').textContent = TITLES[l];
+      document.querySelectorAll('.lang-section').forEach(el => el.classList.toggle('active', el.dataset.lang === l));
+      document.querySelectorAll('.lang-btn').forEach(el => el.classList.toggle('active', el.dataset.lang === l));
     }
-    if ((navigator.language || '').toLowerCase().startsWith('pt')) setLang('pt');
+    const nav = (navigator.language || 'en').toLowerCase().slice(0, 2);
+    if (TITLES[nav]) setLang(nav);
   </script>
 </body>
 </html>
